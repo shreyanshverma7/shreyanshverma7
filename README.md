@@ -1,82 +1,94 @@
-<!-- HEADER BANNER -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0e75b6,100:1a1a2e&height=200&section=header&text=Shreyansh%20Verma&fontColor=ffffff&fontSize=52&fontAlignY=36&desc=Data%20%C3%97%20Design%20%C3%97%20Adventure&descAlignY=58&descSize=18&animation=fadeIn" alt="Shreyansh Verma" />
+<a href="https://shreyanshverma.xyz">
+<picture>
+  <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/hero-dark-sm.svg">
+  <source media="(max-width: 600px)" srcset="assets/hero-light-sm.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+  <img src="assets/hero-light.svg" width="100%" alt="Shreyansh Verma. I turn ideas into working products.">
+</picture>
+</a>
 
-<!-- TYPING ANIMATION -->
-<p align="center">
-  <a href="https://github.com/shreyanshverma7">
-    <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=560&lines=Data+Scientist;Product+Builder;ML+%2F+AI+Explorer;UI%2FUX+%26+Product+Design" alt="Typing SVG" />
-  </a>
-</p>
+I build AI products from the first idea to the thing you can open: the design, the agents, and the tests that check their answers. I studied at IIT (BHU) Varanasi and I'm based in Bengaluru. Away from the screen I travel, play games and turn up at hackathons.
 
-<!-- PROFILE VIEWS -->
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=shreyanshverma7&label=Profile%20views&color=0e75b6&style=for-the-badge" alt="profile views" />
-</p>
+[Portfolio](https://shreyanshverma.xyz) &nbsp;&nbsp; [Resume](https://shreyanshverma.xyz/Shreyansh_Verma_Resume.pdf) &nbsp;&nbsp; [LinkedIn](https://www.linkedin.com/in/shreyanshverma27) &nbsp;&nbsp; [X](https://x.com/bytewithshrey) &nbsp;&nbsp; [Kaggle](https://www.kaggle.com/shreyanshverma27) &nbsp;&nbsp; [Instagram](https://instagram.com/__s_h_r_e_y_a_n_s_h__) &nbsp;&nbsp; [Email](mailto:shreyanshverma7727@gmail.com)
 
----
+## What I'm building
 
-### 👨‍💻 About Me
+<a href="https://www.instagram.com/tallylab.ai">
+<picture>
+  <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/tally-dark-sm.svg">
+  <source media="(max-width: 600px)" srcset="assets/tally-light-sm.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/tally-dark.svg">
+  <img src="assets/tally-light.svg" width="100%" alt="Tally Lab. A motion-graphics studio run by one person, AI and automation. Nothing goes out until a human has approved every step. Reels on Instagram.">
+</picture>
+</a>
+<a href="https://data-analysis-agent-qrj3.onrender.com/">
+<picture>
+  <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/agent-dark-sm.svg">
+  <source media="(max-width: 600px)" srcset="assets/agent-light-sm.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/agent-dark.svg">
+  <img src="assets/agent-light.svg" width="100%" alt="Data Analysis Agent. Ask questions of a CSV, Excel or JSON file in plain language. A team of agents works out the answer. Live demo.">
+</picture>
+</a>
+<a href="https://leadscout.web.app">
+<picture>
+  <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/leadscout-dark-sm.svg">
+  <source media="(max-width: 600px)" srcset="assets/leadscout-light-sm.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/leadscout-dark.svg">
+  <img src="assets/leadscout-light.svg" width="100%" alt="LeadScout. Finds local businesses that are busy but invisible online, and drafts the pitch for each one. Waitlist open.">
+</picture>
+</a>
+<a href="https://praxisjee.com">
+<picture>
+  <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/praxisjee-dark-sm.svg">
+  <source media="(max-width: 600px)" srcset="assets/praxisjee-light-sm.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/praxisjee-dark.svg">
+  <img src="assets/praxisjee-light.svg" width="100%" alt="PraxisJEE. Past JEE questions you can see, with interactive solutions instead of a wall of algebra. Pre-launch.">
+</picture>
+</a>
+<picture>
+  <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/cardpilot-dark-sm.svg">
+  <source media="(max-width: 600px)" srcset="assets/cardpilot-light-sm.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/cardpilot-dark.svg">
+  <img src="assets/cardpilot-light.svg" width="100%" alt="Cardpilot. Which credit card to use for a purchase in India, from rules that cite their source. Prototype.">
+</picture>
 
-- 🎓 &nbsp;Undergrad at **IIT (BHU) Varanasi**, working across data science, ML, and product.
-- 🔭 &nbsp;I turn data into decisions and ideas into shipped products — from notebooks to full-stack apps.
-- 🌱 &nbsp;Currently deepening my work in **PyTorch, TensorFlow**, and building side projects end-to-end.
-- 🏆 &nbsp;Sharing experiments and datasets on [**Kaggle**](https://www.kaggle.com/shreyanshverma27).
-- 🎨 &nbsp;Passionate about **UI/UX & product design** — good products feel effortless.
-- ⚡ &nbsp;Off-screen: traveler, gamer, hackathon regular, and personal-development reader.
+The Data Analysis Agent demo sleeps when nobody is using it, so give it a minute, or [read the code](https://github.com/shreyanshverma7/data-analysis-agent).
 
----
+## On GitHub
 
-### 🛠️ Tech Stack
+<picture>
+  <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/activity-dark-sm.svg">
+  <source media="(max-width: 600px)" srcset="assets/activity-light-sm.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg">
+  <img src="assets/activity-light.svg" width="100%" alt="GitHub activity.">
+</picture>
 
-**Languages**
+## Open source
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+My pull requests to tools for building and testing AI agents, all in review right now.
 
-**ML / Data**
+- [Rhesis](https://github.com/rhesis-ai/rhesis/pulls?q=is%3Apr+author%3Ashreyanshverma7): OpenAI SDK tracing, plus Confluence and monday.com connections
+- [Railtracks](https://github.com/RailtownAI/railtracks/pulls?q=is%3Apr+author%3Ashreyanshverma7): token estimates before a model call, and a fix for tuple parameters in tools
 
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+## Tools I reach for
 
-**Databases**
+<picture>
+  <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/tools-dark-sm.svg">
+  <source media="(max-width: 600px)" srcset="assets/tools-light-sm.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/tools-dark.svg">
+  <img src="assets/tools-light.svg" width="100%" alt="Tools. Languages: Python, SQL, JavaScript, C++, C. AI and ML: LangGraph, PyTorch, TensorFlow, scikit-learn, OpenCV. Data: Pandas, NumPy, PostgreSQL, MySQL. Apps: React, FastAPI, Streamlit. Cloud: AWS, Docker, Kubernetes, Terraform, Git. Design: Figma, Illustrator.">
+</picture>
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+## Say hello
 
-**Cloud & Tools**
+If you're building something and want a second pair of hands, [write to me](mailto:shreyanshverma7727@gmail.com).
 
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-![Illustrator](https://img.shields.io/badge/Illustrator-FF9A00?style=for-the-badge&logo=adobeillustrator&logoColor=white)
+<picture>
+  <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/footer-dark-sm.svg">
+  <source media="(max-width: 600px)" srcset="assets/footer-light-sm.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg">
+  <img src="assets/footer-light.svg" width="100%" alt="">
+</picture>
 
----
-
-### 🔥 Contribution Streak
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=shreyanshverma7&theme=tokyonight&hide_border=true" alt="streak" />
-</p>
-
----
-
-### 🤝 Connect with Me
-
-<p align="center">
-  <a href="https://linkedin.com/in/shreyanshverma27"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://twitter.com/shreyanshv2707"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
-  <a href="https://kaggle.com/shreyanshverma27"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle" /></a>
-  <a href="https://medium.com/@shreyanshvema"><img src="https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" /></a>
-  <a href="https://instagram.com/__s_h_r_e_y_a_n_s_h__"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-  <a href="mailto:shreyanshv97@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://drive.google.com/file/d/12_6VLdqtK5FI8lnDdHEJ5Fv6w7cI9bCW/view?usp=sharing"><img src="https://img.shields.io/badge/Resume-2ea44f?style=for-the-badge&logo=readdotcv&logoColor=white" alt="Resume" /></a>
-</p>
-
-<!-- FOOTER BANNER -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1a2e,100:0e75b6&height=120&section=footer" alt="footer" />
+<!-- Counts the visit. The number is drawn in the activity panel. -->
+<img src="https://komarev.com/ghpvc/?username=shreyanshverma7&style=pixel" alt="">
