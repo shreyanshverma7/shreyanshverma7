@@ -77,10 +77,10 @@ The Data Analysis Agent demo sleeps when nobody is using it, so give it a minute
 ## Tools I reach for
 
 <picture>
-  <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/tools-dark-sm.webp">
-  <source media="(max-width: 600px)" srcset="assets/tools-light-sm.webp">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/tools-dark.webp">
-  <img src="assets/tools-light.webp" width="100%" alt="Tools. Languages: Python, SQL, JavaScript, C++, C. AI and ML: LangGraph, PyTorch, TensorFlow, scikit-learn, OpenCV. Data: Pandas, NumPy, PostgreSQL, MySQL. Apps: React, FastAPI, Streamlit. Cloud: AWS, Docker, Kubernetes, Terraform, Git. Design: Figma, Illustrator.">
+  <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/tools-dark-sm.svg">
+  <source media="(max-width: 600px)" srcset="assets/tools-light-sm.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/tools-dark.svg">
+  <img src="assets/tools-light.svg" width="100%" alt="Tools. Languages: Python, SQL, JavaScript, C++, C. AI and ML: LangGraph, PyTorch, TensorFlow, scikit-learn, OpenCV. Data: Pandas, NumPy, PostgreSQL, MySQL. Apps: React, FastAPI, Streamlit. Cloud: AWS, Docker, Kubernetes, Terraform, Git. Design: Figma, Illustrator.">
 </picture>
 
 ## Say hello

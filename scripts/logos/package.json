@@ -1,8 +1,7 @@
 {
   "private": true,
-  "description": "npm install && node render.js && python3 compose.py ../../assets",
+  "description": "Only needed to add or change a logo: npm install && node maps.js && python3 trace.py, then python3 ../tools.py",
   "dependencies": {
-    "three": "0.188.0",
     "simple-icons": "16.41.0",
     "@iconify-json/logos": "1.2.21",
     "@iconify-json/devicon": "1.2.95",

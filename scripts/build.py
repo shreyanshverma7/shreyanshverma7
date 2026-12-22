@@ -5,7 +5,7 @@
 
 Text is drawn as outlines, because GitHub serves README images without web
 fonts. The words also live in the README as alt text: keep the two in step.
-The 3D tool logos are made separately, in tools3d/.
+The tool logos are drawn separately, by tools.py.
 """
 import io
 import json
