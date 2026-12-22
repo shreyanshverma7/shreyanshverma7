@@ -1,21 +1,7 @@
 {
-  "projects": {
     "rhesis-ai/rhesis": "Rhesis",
     "RailtownAI/railtracks": "Railtracks",
     "study8677/repobrain": "RepoBrain",
     "alokemajumder/Wazuh-MCP-Server": "Wazuh MCP Server",
     "necoz-oss/is-kit": "is-kit"
-  },
-  "pulls": {
-    "rhesis-ai/rhesis#3495": ["OpenAI SDK tracing", "Calls made through the OpenAI client are traced without extra code."],
-    "rhesis-ai/rhesis#3497": ["Confluence import over MCP", "Confluence pages can be imported, with the server running in read-only mode."],
-    "rhesis-ai/rhesis#3498": ["monday.com over MCP", "monday.com boards become a source that can be read through MCP."],
-    "RailtownAI/railtracks#1880": ["Token estimates", "Check the size of a request before sending it to a model."],
-    "RailtownAI/railtracks#1883": ["Tuple parameters in tools", "A fix so that tuple parameters produce array schemas."],
-    "study8677/repobrain#356": ["Workspace alias docs", "Explains when repeated workspace paths need an alias in the project manifest."],
-    "alokemajumder/Wazuh-MCP-Server#203": ["Grafana dashboard", "A ready-made dashboard for the server's metrics endpoint."],
-    "alokemajumder/Wazuh-MCP-Server#204": ["Kubernetes examples", "Example manifests for running the server on Kubernetes."],
-    "necoz-oss/is-kit#650": ["Array guard tests", "Tests that an error thrown inside an array check reaches the caller unchanged."],
-    "necoz-oss/is-kit#651": ["Struct guard tests", "The same tests for the required fields of an object."]
-  }
 }

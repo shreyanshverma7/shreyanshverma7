@@ -5,6 +5,7 @@
 
 Text is drawn as outlines, because GitHub serves README images without web
 fonts. The words also live in the README as alt text: keep the two in step.
+The 3D tool logos are made separately, in tools3d/.
 """
 import io
 import json
@@ -48,15 +49,6 @@ FEATURE = ("Tally Lab",
            "A motion-graphics studio run by one person, AI and automation. "
            "Nothing goes out until a human has approved every step.",
            "Reels on Instagram")
-
-TOOLS = [
-    ("Languages", "Python, SQL, JavaScript, C++, C"),
-    ("AI and ML", "LangGraph, PyTorch, TensorFlow, scikit-learn, OpenCV"),
-    ("Data", "Pandas, NumPy, PostgreSQL, MySQL"),
-    ("Apps", "React, FastAPI, Streamlit"),
-    ("Cloud", "AWS, Docker, Kubernetes, Terraform, Git"),
-    ("Design", "Figma, Illustrator"),
-]
 
 # 11 x 19 frames, the shape of a reel: script, storyboard, finished piece.
 FRAMES = ["""
@@ -363,29 +355,6 @@ def feature(theme, mobile):
     return svg(w, h, body, f"{title}. {desc} {state}.")
 
 
-def tools(theme, mobile):
-    """Names set like the project titles, on the same left edge."""
-    c = THEMES[theme]
-    w, left, size, step = (400, 0, 23, 32) if mobile else (846, 124, 25, 36)
-    y, body = 0, ""
-    for i, (group, names) in enumerate(TOOLS):
-        if i:
-            body += f'<path d="M0 {y}.5H{w}" stroke="{c["rule"]}"/>'
-        y += 38
-        body += f'<path fill="{c["muted"]}" d="{SANS.path(group, 0, y, 17)}"/>'
-        if mobile:
-            y += 32
-        x = left
-        for name in names.split(", "):
-            wide = SERIF.width(name, size, -0.01)
-            if x + wide > w:
-                x, y = left, y + step
-            body += f'<path fill="{c["ink"]}" d="{SERIF.path(name, x, y, size, -0.01)}"/>'
-            x += wide + 26
-        y += 24
-    return svg(w, y, body, "Tools. " + " ".join(f"{g}: {n}." for g, n in TOOLS))
-
-
 def footer(theme, mobile):
     """The grid from the top of the page, settling into a wave."""
     c = THEMES[theme]
@@ -407,7 +376,7 @@ def footer(theme, mobile):
 
 def lettering():
     """Just the outlines activity.py needs to redraw its panel each day."""
-    chars = "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789, "
+    chars = "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789, -._+"
     out = {}
     for key, face in (("serif", SERIF), ("sans", SANS)):
         out[key] = {"upem": face.upem, "glyphs": {}}
@@ -424,7 +393,6 @@ for theme in THEMES:
         tail = f"{theme}{'-sm' if mobile else ''}.svg"
         (OUT / f"hero-{tail}").write_text(hero(theme, mobile))
         (OUT / f"tally-{tail}").write_text(feature(theme, mobile))
-        (OUT / f"tools-{tail}").write_text(tools(theme, mobile))
         (OUT / f"footer-{tail}").write_text(footer(theme, mobile))
         for p in PROJECTS:
             (OUT / f"{p[0]}-{tail}").write_text(project(p, theme, mobile))
