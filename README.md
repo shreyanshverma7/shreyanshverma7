@@ -65,10 +65,26 @@ The Data Analysis Agent demo sleeps when nobody is using it, so give it a minute
 
 ## Open source
 
-My pull requests to tools for building and testing AI agents, all in review right now.
+<!-- open-source:start -->
+10 pull requests to 5 projects by other people: 5 merged, 5 in review.
 
-- [Rhesis](https://github.com/rhesis-ai/rhesis/pulls?q=is%3Apr+author%3Ashreyanshverma7): OpenAI SDK tracing, plus Confluence and monday.com connections
-- [Railtracks](https://github.com/RailtownAI/railtracks/pulls?q=is%3Apr+author%3Ashreyanshverma7): token estimates before a model call, and a fix for tuple parameters in tools
+### Merged
+
+- **Rhesis**: [OpenAI SDK tracing](https://github.com/rhesis-ai/rhesis/pull/3495). Calls made through the OpenAI client are traced without extra code.
+- **Rhesis**: [Confluence import over MCP](https://github.com/rhesis-ai/rhesis/pull/3497). Confluence pages can be imported, with the server running in read-only mode.
+- **RepoBrain**: [Workspace alias docs](https://github.com/study8677/repobrain/pull/356). Explains when repeated workspace paths need an alias in the project manifest.
+- **is-kit**: [Array guard tests](https://github.com/necoz-oss/is-kit/pull/650). Tests that an error thrown inside an array check reaches the caller unchanged.
+- **is-kit**: [Struct guard tests](https://github.com/necoz-oss/is-kit/pull/651). The same tests for the required fields of an object.
+
+### In review
+
+- **Railtracks**: [Token estimates](https://github.com/RailtownAI/railtracks/pull/1880). Check the size of a request before sending it to a model.
+- **Railtracks**: [Tuple parameters in tools](https://github.com/RailtownAI/railtracks/pull/1883). A fix so that tuple parameters produce array schemas.
+- **Rhesis**: [monday.com over MCP](https://github.com/rhesis-ai/rhesis/pull/3498). monday.com boards become a source that can be read through MCP.
+- **Wazuh MCP Server**: [Grafana dashboard](https://github.com/alokemajumder/Wazuh-MCP-Server/pull/203). A ready-made dashboard for the server's metrics endpoint.
+- **Wazuh MCP Server**: [Kubernetes examples](https://github.com/alokemajumder/Wazuh-MCP-Server/pull/204). Example manifests for running the server on Kubernetes.
+
+<!-- open-source:end -->
 
 ## Tools I reach for
 
