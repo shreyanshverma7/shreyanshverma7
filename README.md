@@ -77,7 +77,7 @@ The Data Analysis Agent demo sleeps when nobody is using it, so give it a minute
 A few worth opening:
 
 - **Rhesis**, a testing platform for AI agents: [OpenAI tracing](https://github.com/rhesis-ai/rhesis/pull/3495), and [Confluence](https://github.com/rhesis-ai/rhesis/pull/3497) and [monday.com](https://github.com/rhesis-ai/rhesis/pull/3498) imports over MCP.
-- **Ansvisor**, which tracks how AI describes a brand: an [OpenCart connector](https://github.com/ansvisor/ansvisor/pull/3727) and a [prompt library](https://github.com/ansvisor/ansvisor/pull/3741).
+- **Ansvisor**, which tracks how AI describes a brand: [local AI models](https://github.com/ansvisor/ansvisor/pull/4007), a [Helm chart](https://github.com/ansvisor/ansvisor/pull/4011), and connectors for [OpenCart](https://github.com/ansvisor/ansvisor/pull/3727), [Shopware](https://github.com/ansvisor/ansvisor/pull/4012) and [PrestaShop](https://github.com/ansvisor/ansvisor/pull/4057).
 - **Wazuh MCP Server**, which gives AI agents security data: a [Grafana dashboard](https://github.com/alokemajumder/Wazuh-MCP-Server/pull/203) and [Kubernetes examples](https://github.com/alokemajumder/Wazuh-MCP-Server/pull/204).
 - **toqito**, a quantum information library: a [fix for a positive-definite check](https://github.com/vprusso/toqito/pull/2195) that let singular matrices through.
 - **Agav**, a coding agent for the terminal: a [clear warning](https://github.com/prapaa-ai/agav/pull/1488) when its config file is broken.
