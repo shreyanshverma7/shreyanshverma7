@@ -60,7 +60,7 @@ The Data Analysis Agent demo sleeps when nobody is using it, so give it a minute
   <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/activity-dark-sm.svg">
   <source media="(max-width: 600px)" srcset="assets/activity-light-sm.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg">
-  <img src="assets/activity-light.svg" width="100%" alt="GitHub activity. 859 contributions in the last year. Current streak 8 days, longest 8 days. 1,069 profile visits.">
+  <img src="assets/activity-light.svg" width="100%" alt="GitHub activity. 950 contributions in the last year. Current streak 9 days, longest 9 days. 1,069 profile visits.">
 </picture>
 
 ## Open source
