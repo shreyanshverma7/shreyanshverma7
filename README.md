@@ -70,7 +70,7 @@ The Data Analysis Agent demo sleeps when nobody is using it, so give it a minute
   <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/opensource-dark-sm.svg">
   <source media="(max-width: 600px)" srcset="assets/opensource-light-sm.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/opensource-dark.svg">
-  <img src="assets/opensource-light.svg" width="100%" alt="Open source. 29 pull requests to 12 projects: 18 merged, 11 in review. Rhesis 7, Ansvisor 6, Wazuh MCP Server 2, is-kit 2, toqito 2, 7 more projects 10.">
+  <img src="assets/opensource-light.svg" width="100%" alt="Open source. 74 pull requests to 27 projects: 50 merged, 24 in review. Stigmer 14, Ansvisor 14, Rhesis 9, Inkvoice 3, Eigen 3, 22 more projects 31.">
 </picture>
 </a>
 
