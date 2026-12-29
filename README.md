@@ -78,6 +78,7 @@ A few worth opening:
 
 - **Rhesis**, a testing platform for AI agents: [OpenAI tracing](https://github.com/rhesis-ai/rhesis/pull/3495), and [Confluence](https://github.com/rhesis-ai/rhesis/pull/3497) and [monday.com](https://github.com/rhesis-ai/rhesis/pull/3498) imports over MCP.
 - **Ansvisor**, which tracks how AI describes a brand: [local AI models](https://github.com/ansvisor/ansvisor/pull/4007), a [Helm chart](https://github.com/ansvisor/ansvisor/pull/4011), and connectors for [OpenCart](https://github.com/ansvisor/ansvisor/pull/3727), [Shopware](https://github.com/ansvisor/ansvisor/pull/4012) and [PrestaShop](https://github.com/ansvisor/ansvisor/pull/4057).
+- **Stigmer**, a backend for AI agents: fixes for tool calls that got lost with [Gemini](https://github.com/stigmer/stigmer/pull/4200) and [OpenAI](https://github.com/stigmer/stigmer/pull/4225) models, and for [very large images](https://github.com/stigmer/stigmer/pull/4253) that blocked a session.
 - **Wazuh MCP Server**, which gives AI agents security data: a [Grafana dashboard](https://github.com/alokemajumder/Wazuh-MCP-Server/pull/203) and [Kubernetes examples](https://github.com/alokemajumder/Wazuh-MCP-Server/pull/204).
 - **toqito**, a quantum information library: a [fix for a positive-definite check](https://github.com/vprusso/toqito/pull/2195) that let singular matrices through.
 - **Agav**, a coding agent for the terminal: a [clear warning](https://github.com/prapaa-ai/agav/pull/1488) when its config file is broken.
